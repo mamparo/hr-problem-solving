@@ -1,0 +1,6 @@
+def aVeryBigSum(ar):
+    # Write your code here
+    longNum = 0
+    for number in range(len(ar)):
+        longNum += ar[number]
+    return longNum

@@ -1,0 +1,25 @@
+def plusMinus(arr):
+    # Write your code here
+    
+    # Variables to store number of positive, negative and zero elements
+    pos = 0
+    neg = 0
+    zero = 0
+    
+    # Loop through array
+    for i in arr:
+        # Check if element in Array is Positive, Negative, or Zero
+        if(i == 0):
+            zero = zero + 1
+        elif(i > 0):
+            pos = pos + 1
+        else:
+            neg = neg + 1
+    # Calculate the ratio
+    posRatio = pos / len(arr)
+    negRatio = neg / len(arr)
+    zeroRatio = zero / len(arr)
+    # Print the ratio
+    print(posRatio)
+    print(negRatio)
+    print(zeroRatio)

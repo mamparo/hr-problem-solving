@@ -1,0 +1,19 @@
+def timeConversion(s):
+    # Write your code here
+    milTime = ""
+    if(s.find("PM") == 8):
+        timesplit = s.split(":")
+        if(int(timesplit[0]) < 12):
+            hour = int(timesplit[0]) + 12
+        else:
+            hour = 12
+        milTime = str(hour) + ":" + timesplit[1] + ":" + timesplit[2].split("PM")[0]
+    elif(s.find("AM") == 8):
+        timesplit = s.split(":")
+        if(int(timesplit[0]) == 12):
+            hour = "00"
+            milTime = hour + ":" + timesplit[1] + ":" + timesplit[2].split("AM")[0]
+        else:
+            milTime = timesplit[0] + ":" + timesplit[1] + ":" + timesplit[2].split("AM")[0]
+        
+    return milTime

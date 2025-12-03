@@ -1,0 +1,19 @@
+def gradingStudents(grades):
+    # Write your code here
+    finalGrades = []
+    
+    for i in grades:
+        if(i > 37):
+            nextMultiple = math.ceil(i/5) * 5
+            if(nextMultiple - i == 1):
+                newGrade = i + 1
+                finalGrades.append(newGrade)
+            elif(nextMultiple - i == 2):
+                newGrade = i + 2
+                finalGrades.append(newGrade)
+            else:
+                finalGrades.append(i)
+        else:
+            finalGrades.append(i)
+    
+    return finalGrades

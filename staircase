@@ -1,0 +1,12 @@
+def staircase(n):
+    # Write your code here
+    line = ""
+    whitespace = n - 1
+    for i in range(n):
+        for j in range(whitespace):
+            line += " "
+        for j in range(i+1):
+            line += "#"
+        print(line)
+        line = ""
+        whitespace -= 1

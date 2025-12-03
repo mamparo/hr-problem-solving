@@ -1,0 +1,9 @@
+def compareTriplets(a, b):
+    # Write your code here
+    score = [0,0]
+    for number in range(len(a)):
+        if a[number] > b[number]:
+            score[0] = score[0] + 1
+        elif a[number] < b[number]:
+            score[1] = score[1] + 1
+    return score

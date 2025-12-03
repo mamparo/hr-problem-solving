@@ -1,0 +1,13 @@
+def diagonalDifference(arr):
+    # Write your code here
+    difference = 0
+    lToR = 0
+    rToL = 0
+    for i in range(0,len(arr)):
+        for j in range(0,len(arr)):
+            if (i == j):
+                lToR += arr[i][j]
+            if (i + j) == (len(arr) - 1):
+                rToL += arr[i][j]
+    result = abs(lToR - rToL)
+    return result
